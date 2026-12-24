@@ -26,4 +26,4 @@ Email **[hubmartllc@gmail.com](mailto:hubmartllc@gmail.com)**.
 
 ## Privacy
 
-Read the [privacy policy](privacy/).
+Read the [privacy policy](https://myhalalcompass.com/policies/).
